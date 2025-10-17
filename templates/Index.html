@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Phishing URL Detector</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Phishing URL Detector 🔒</h1>
+        <input type="text" id="urlInput" placeholder="Enter URL here...">
+        <button onclick="checkURL()">Check URL</button>
+        <div id="resultContainer">
+            <div id="result"></div>
+            <div id="probBarContainer">
+                <div id="probBar"></div>
+            </div>
+            <button id="copyBtn" onclick="copyResult()">Copy Result</button>
+        </div>
+        <div id="historyContainer">
+            <h3>Last Checked URLs</h3>
+            <ul id="historyList"></ul>
+        </div>
+    </div>
+    
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    width: 450px;
+    text-align: center;
+}
+
+h1 { margin-bottom: 30px; color: #333; }
+
+input {
+    width: 80%;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-size: 16px;
+    transition: all 0.3s;
+}
+
+input:focus {
+    border-color: #4facfe;
+    box-shadow: 0 0 10px rgba(79,172,254,0.5);
+    outline: none;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    background: #4facfe;
+    color: #fff;
+    font-size: 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s;
+    margin-top: 10px;
+}
+
+button:hover { background: #00f2fe; }
+
+#resultContainer { margin-top: 20px; }
+#result { font-size: 20px; margin-bottom: 10px; font-weight: bold; opacity:0; transition: opacity 0.5s; }
+
+#probBarContainer {
+    width: 100%;
+    height: 25px;
+    background: #ddd;
+    border-radius: 15px;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+#probBar {
+    height: 100%;
+    width: 0;
+    background: red;
+    border-radius: 15px;
+    transition: width 0.5s, background 0.5s;
+}
+
+#copyBtn { display: none; }
+
+#historyContainer { margin-top: 30px; text-align: left; }
+#historyContainer ul { padding-left: 20px; }
+#historyContainer li { margin-bottom: 5px; }
